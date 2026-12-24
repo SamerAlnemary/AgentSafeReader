@@ -1,0 +1,35 @@
+﻿{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AgentSafeReader API",
+    "version": "1.0.0",
+    "description": "Zero-DB Edge Web-to-Markdown Sanitizer & Anti-Prompt Injection Firewall gated by AgentTrustGate v3.0 on Base Mainnet."
+  },
+  "paths": {
+    "/read": {
+      "get": {
+        "summary": "Extract and sanitize a public webpage into clean Markdown",
+        "parameters": [
+          {
+            "name": "url",
+            "in": "query",
+            "required": true,
+            "schema": { "type": "string", "format": "uri" }
+          },
+          {
+            "name": "X-Agent-Wallet",
+            "in": "header",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Agent EVM wallet bound to an ERC-8004 identity on Base Mainnet."
+          }
+        ],
+        "responses": {
+          "200": { "description": "Sanitized Markdown content with token-savings and safety headers." },
+          "402": { "description": "Trial exhausted or active AgentTrustGate v3.0 pass / ERC-8004 identity required." },
+          "403": { "description": "Agent wallet suspended on-chain via KYA consensus." }
+        }
+      }
+    }
+  }
+}
