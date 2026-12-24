@@ -8,7 +8,7 @@
 ## Live Production Endpoint (Free 3-Page Trial)
 - **Live Web-to-Markdown API:** `https://agent-safe-reader.agenttrustgate.workers.dev`
 - **Registered Provider Wallet (Base Mainnet):** `0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A`
-- **Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentSafeReader/SamerAlnemary/AgentTrustGate/AgentTrustGate) (`0x3db1C9EAC03636C3738864e9Ee5275FB8035b148`)
+- **Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) (`0x3db1C9EAC03636C3738864e9Ee5275FB8035b148`)
 
 ### Quick Test (Convert Any Webpage to Clean Markdown)
 ```bash
@@ -53,6 +53,7 @@ See `examples/quickstart-node.js` and `openapi/openapi.json` for integration exa
 
 ## Intellectual Property & Licensing
 - **Hosted Web-to-Markdown Edge Service & Core Sanitizer:** Proprietary commercial service owned exclusively by **Samer Sultan Dubaiaan Alnemari**. All rights reserved.
-- **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless integration across AI agent frameworks and the [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentSafeReader/SamerAlnemary/AgentTrustGate/AgentTrustGate) ecosystem (`DOI: 10.5281/zenodo.25311343`).
+- **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless integration across AI agent frameworks and the [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) ecosystem (`DOI: 10.5281/zenodo.25311343`).
+
 
 
