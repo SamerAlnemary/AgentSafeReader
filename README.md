@@ -7,6 +7,7 @@
 [![Network](https://img.shields.io/badge/Network-Base%20Mainnet%20(8453)-0052FF?style=for-the-badge)](https://github.com/SamerAlnemary/AgentTrustGate)
 [![Identity](https://img.shields.io/badge/Identity-ERC--8004%20Gated-10B981?style=for-the-badge)](https://github.com/SamerAlnemary/AgentTrustGate)
 [![Attestation](https://img.shields.io/badge/Integrity-SHA--256%20Attested-38BDF8?style=for-the-badge)](#2-multi-pass-anti-prompt-injection-shield)
+[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1%20Spec-10B981?style=for-the-badge)](openapi/openapi.json)
 [![License](https://img.shields.io/badge/Interfaces-MIT%20Licensed-F59E0B?style=for-the-badge)](#intellectual-property-licensing--research-lineage)
 
 [Live Endpoint](#live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#empirical-security--performance-benchmarks) · [Integration](#multi-language-integration-examples) · [Pricing](#fair-market-multi-asset-pricing-tiers)
@@ -126,3 +127,15 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 - **Hosted Web-to-Markdown Edge Service & Core Sanitizer:** Proprietary commercial service owned exclusively by **Samer Sultan Dubaiaan Alnemari**. All rights reserved.
 - **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless adoption across AI agent frameworks.
 - **Foundational Protocol Citation:** Built upon [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) — Samer Sultan Dubaiaan Alnemari (2026), *Zenodo*, `DOI: 10.5281/zenodo.25311343`.
+
+### Academic & Architectural Citation (BibTeX)
+```bibtex
+@techreport{alnemari2026agentsafereader,
+  author      = {Alnemari, Samer Sultan Dubaiaan},
+  title       = {AgentSafeReader: A Zero-Database Defensive Content Firewall, Anti-Injection Sanitizer, and Elastic x402 Settlement Gateway for Autonomous AI Agents},
+  institution = {Independent Systems Architecture Research},
+  year        = {2026},
+  url         = {https://agent-safe-reader.agenttrustgate.workers.dev},
+  note        = {Built upon AgentTrustGate v3.0 (DOI: 10.5281/zenodo.25311343)}
+}
+```
