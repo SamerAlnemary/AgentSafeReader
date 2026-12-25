@@ -4,14 +4,13 @@
 **Fast, Clean Web-to-Markdown API for AI Agents — with Built-in Anti-Prompt Injection Sanitization, SHA-256 Content Attestation & Multi-Asset x402 Settlement**
 
 [![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate%20v3.0-0052FF?style=for-the-badge)](https://github.com/SamerAlnemary/AgentTrustGate)
-[![Network](https://img.shields.io/badge/Network-Base%20Mainnet%20(8453)-0052FF?style=for-the-badge)](https://github.com/SamerAlnemary/AgentTrustGate)
-[![Identity](https://img.shields.io/badge/Identity-ERC--8004%20Gated-10B981?style=for-the-badge)](https://github.com/SamerAlnemary/AgentTrustGate)
-[![Attestation](https://img.shields.io/badge/Integrity-SHA--256%20Attested-38BDF8?style=for-the-badge)](#2-multi-pass-anti-prompt-injection-shield)
-[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1%20Spec-10B981?style=for-the-badge)](openapi/openapi.json)
-[![License](https://img.shields.io/badge/Interfaces-MIT%20Licensed-F59E0B?style=for-the-badge)](#intellectual-property-licensing--research-lineage)
+[![Contract](https://img.shields.io/badge/Contract-0x3db1...b148%20(Base)-0052FF?style=for-the-badge)](https://basescan.org/address/0x3db1C9EAC03636C3738864e9Ee5275FB8035b148)
+[![Provider](https://img.shields.io/badge/Provider-0x30CF...935A%20(Verified)-10B981?style=for-the-badge)](https://basescan.org/address/0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A)
+[![Live Edge](https://img.shields.io/badge/Live%20Edge-Cloudflare%20Workers-F38020?style=for-the-badge)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
 
-
-[![Edge](https://img.shields.io/badge/Edge-Cloudflare%20Workers-F38020?style=for-the-badge)](#live-production-endpoint) [![SDK](https://img.shields.io/badge/Client-Node.js%20%7C%20Python-3776AB?style=for-the-badge)](#multi-language-integration-examples) [![MCP](https://img.shields.io/badge/AI%20Agents-Claude%20MCP-8B5CF6?style=for-the-badge)](#multi-language-integration-examples)
+[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1%20Spec-38BDF8?style=for-the-badge)](openapi/openapi.json)
+[![Discovery](https://img.shields.io/badge/Discovery-.well--known-8B5CF6?style=for-the-badge)](well-known/agent-trust-gate.json)
+[![License](https://img.shields.io/badge/Interfaces-MIT%20Licensed-F59E0B?style=for-the-badge)](LICENSE)
 
 [Live Endpoint](#live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#empirical-security--performance-benchmarks) · [Integration](#multi-language-integration-examples) · [Pricing](#fair-market-multi-asset-pricing-tiers)
 
@@ -153,6 +152,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 **Samer Sultan Dubaiaan Alnemari**
 
 </div>
+
 
 
 
