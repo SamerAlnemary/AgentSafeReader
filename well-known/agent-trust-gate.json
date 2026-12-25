@@ -1,36 +1,23 @@
 ﻿{
-    "schemaVersion":  "3.0",
-    "name":  "AgentSafeReader",
-    "tagline":  "Anti-Injection Web-to-Markdown Content Firewall for Autonomous AI Agents",
-    "protocol":  "AgentTrustGate-v3",
-    "chainId":  8453,
-    "network":  "Base Mainnet",
-    "contractAddress":  "0x3db1C9EAC03636C3738864e9Ee5275FB8035b148",
-    "requiredIdentityStandard":  "ERC-8004",
-    "trialPolicy":  {
-                        "anonymousLifetimePages":  3,
-                        "enforcementAfterTrial":  "HTTP_402_ERC8004_REQUIRED"
-                    },
-    "pricingTiers":  [
-                         {
-                             "name":  "Standard Hourly Pass",
-                             "priceUSDC":  0.15,
-                             "hourlyQuota":  60
-                         },
-                         {
-                             "name":  "Verified-Safe Hourly Pass",
-                             "priceUSDC":  0.25,
-                             "hourlyQuota":  80
-                         },
-                         {
-                             "name":  "24-Hour Research Pass",
-                             "priceUSDC":  1.50,
-                             "dailyQuota":  600
-                         }
-                     ],
-    "endpoints":  {
-                      "extract":  "/read",
-                      "health":  "/health"
-                  },
-    "providerAddress":  "0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A"
+  "schemaVersion": "3.0",
+  "serviceVersion": "2.1.0-federated",
+  "name": "AgentSafeReader",
+  "tagline": "Fast Web-to-Markdown API with Anti-Prompt Injection Sanitization & SHA-256 Attestation",
+  "protocol": "AgentTrustGate-v3",
+  "chainId": 8453,
+  "network": "Base Mainnet",
+  "contractAddress": "0x3db1C9EAC03636C3738864e9Ee5275FB8035b148",
+  "providerAddress": "0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A",
+  "acceptedAssets": ["ETH", "USDC", "DAI"],
+  "requiredIdentityStandard": "ERC-8004",
+  "attestationHeader": "X-Content-Sha256",
+  "trialPolicy": {
+    "anonymousLifetimePages": 3,
+    "enforcementAfterTrial": "HTTP_402_ERC8004_REQUIRED"
+  },
+  "endpoints": {
+    "extract": "/read",
+    "onboarding": "/onboarding/tx-data",
+    "health": "/health"
+  }
 }
