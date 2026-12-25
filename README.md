@@ -3,14 +3,11 @@
 # AgentSafeReader
 **Fast, Clean Web-to-Markdown API for AI Agents — with Built-in Anti-Prompt Injection Sanitization, SHA-256 Content Attestation & Multi-Asset x402 Settlement**
 
-[![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate%20v3.0-0052FF?style=for-the-badge)](https://github.com/SamerAlnemary/AgentTrustGate)
-[![Contract](https://img.shields.io/badge/Contract-0x3db1...b148%20(Base)-0052FF?style=for-the-badge)](https://basescan.org/address/0x3db1C9EAC03636C3738864e9Ee5275FB8035b148)
-[![Provider](https://img.shields.io/badge/Provider-0x30CF...935A%20(Verified)-10B981?style=for-the-badge)](https://basescan.org/address/0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A)
-[![Live Edge](https://img.shields.io/badge/Live%20Edge-Cloudflare%20Workers-F38020?style=for-the-badge)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
-
-[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1%20Spec-38BDF8?style=for-the-badge)](openapi/openapi.json)
-[![Discovery](https://img.shields.io/badge/Discovery-.well--known-8B5CF6?style=for-the-badge)](well-known/agent-trust-gate.json)
-[![License](https://img.shields.io/badge/Interfaces-MIT%20Licensed-F59E0B?style=for-the-badge)](LICENSE)
+[![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate_v3.0-0052FF?style=flat-square)](https://https://github.com)
+[![Contract](https://img.shields.io/badge/Base_Contract-0x3db1...b148-0052FF?style=flat-square)](https://basescan.org/address/0x3db1C9EAC03636C3738864e9Ee5275FB8035b148)
+[![Provider](https://img.shields.io/badge/Verified_Provider-0x30CF...935A-10B981?style=flat-square)](https://basescan.org/address/0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A)
+[![Live Edge](https://img.shields.io/badge/Live_Edge-Healthy-10B981?style=flat-square)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
+[![License](https://img.shields.io/badge/Interfaces-MIT-F59E0B?style=flat-square)](LICENSE)
 
 [Live Endpoint](#-live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#security-benchmarks) · [Integration](#-multi-language-integration-examples) · [Pricing](#-fair-market-multi-asset-pricing-tiers)
 
@@ -111,10 +108,9 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 | Tier | Settlement Rate (ETH / USDC / DAI) | Quota Ceiling | Included Capabilities |
 | :--- | :---: | :---: | :--- |
-| **Anonymous Trial** | `.00` | **3 pages lifetime** | Clean Web-to-Markdown + Sanitization (`ERC-8004` required after page 3) |
-| **Standard Hourly Pass** | `.15 USD / hr` | **60 pages / hr** | Clean Web-to-Markdown + SHA-256 Attestation + `ERC-8004` Gate |
-| **Verified-Safe Pass** | `.25 USD / hr` | **80 pages / hr** | Deep Prompt Sanitization + Priority Edge Caching |
-| **24-Hour Research Pass** | `.50 USD / 24h` | **600 pages / day** | Continuous research scraping (max 60 pages/hr pacing) |
+| **Anonymous Trial** | `$0.00` | **3 pages lifetime** | Full Web-to-Markdown + Sanitization (`ERC-8004` required after page 3) |
+| **Standard Hourly Pass** | `$0.15 USD / hr` | **60 pages / hr** | Clean Web-to-Markdown + SHA-256 Attestation + `ERC-8004` Gate |
+| **24-Hour Research Pass** | `$2.50 USD / 24h` | **1,200 pages / day** *(max 60/hr)* | Continuous 24h agent research (~30% discount vs. hourly passes) |
 
 ---
 
@@ -126,17 +122,12 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 ---
 
-## 📚 Intellectual Property, Licensing & Research Lineage
-- **Hosted Web-to-Markdown Edge Service & Core Sanitizer:** Proprietary commercial service owned exclusively by **Samer Sultan Dubaiaan Alnemari**. All rights reserved.
+## 📜 Licensing & Protocol Attribution
+
+- **Hosted Edge Service & Core Sanitizer:** Proprietary commercial service owned exclusively by **Samer Sultan Dubaiaan Alnemari**. All rights reserved.
 - **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless adoption across AI agent frameworks.
-- **Foundational Protocol Citation:** Built upon [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) — Samer Sultan Dubaiaan Alnemari (2026), *Zenodo*, `DOI: 10.5281/zenodo.25311343`.
+- **Underlying Trust & Settlement Protocol:** Built upon [AgentTrustGate v3.0](https://https://github.com) (`DOI: 10.5281/zenodo.25311343`).
 
-## 🔬 Research & Theoretical Foundations
-
-| Domain | Publication Title | Archive & Identifier |
-| :--- | :--- | :--- |
-| **Protocol Architecture & AI Economy** | *AgentTrustGate v3.0: Non-Custodial AI Agent Identity & HTTP 402 Settlement* | [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25311343-1682d4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25311343) |
-| **Distributed Systems & Web3 Security** | *Autonomous Multi-chain Swarm Orchestration Engine: Cryptographic Bytecode Evasion & Mitigation* | [![SSRN Pre-print](https://img.shields.io/badge/SSRN-Abstract%207693207-0052FF)](https://ssrn.com/abstract=7693207) |
 ---
 
 <div align="center">
@@ -148,16 +139,8 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 <br/>
 
-[![SSRN Author Portfolio](https://img.shields.io/badge/SSRN-Author_Portfolio-0B0F19?style=for-the-badge)](https://ssrn.com/author=9323852)
+[![SSRN Author Portfolio](https://img.shields.io/badge/SSRN-Author_Portfolio-0B0F19?style=for-the-badge)](https://https://ssrn.com)
 
 **Samer Sultan Dubaiaan Alnemari**
 
 </div>
-
-
-
-
-
-
-
-
