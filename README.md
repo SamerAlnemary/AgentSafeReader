@@ -30,14 +30,14 @@ Every response returns clean Markdown along with real-time compression and safet
 
 ---
 
-## Fair-Market Pricing Tiers (USDC on Base)
+## Fair-Market Pricing Tiers (Multi-Asset ETH / USDC / DAI on Base)
 
 | Tier | Price | Quota Limit | Included Capabilities |
 | :--- | :---: | :---: | :--- |
 | **Anonymous Trial** | `$0.00` | **3 pages lifetime** | Clean Web-to-Markdown + Sanitization (`ERC-8004` required after page 3) |
-| **Standard Hourly Pass** | `$0.15 USDC / hr` | **60 pages / hr** | Clean Web-to-Markdown + Token Telemetry + `ERC-8004` Gate |
-| **Verified-Safe Pass** | `$0.25 USDC / hr` | **80 pages / hr** | Deep Prompt Sanitization + Safety Attestation Headers |
-| **24-Hour Research Pass** | `$1.50 USDC / 24h` | **600 pages / day** | Continuous research scraping (max 60 pages/hr pacing) |
+| **Standard Hourly Pass** | `$0.15 USD / hr (ETH, USDC, DAI)` | **60 pages / hr** | Clean Web-to-Markdown + Token Telemetry + `ERC-8004` Gate |
+| **Verified-Safe Pass** | `$0.25 USD / hr (ETH, USDC, DAI)` | **80 pages / hr** | Deep Prompt Sanitization + Safety Attestation Headers |
+| **24-Hour Research Pass** | `$1.50 USD / 24h (ETH, USDC, DAI)` | **600 pages / day** | Continuous research scraping (max 60 pages/hr pacing) |
 
 ---
 
@@ -55,5 +55,13 @@ See `examples/quickstart-node.js` and `openapi/openapi.json` for integration exa
 - **Hosted Web-to-Markdown Edge Service & Core Sanitizer:** Proprietary commercial service owned exclusively by **Samer Sultan Dubaiaan Alnemari**. All rights reserved.
 - **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless integration across AI agent frameworks and the [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) ecosystem (`DOI: 10.5281/zenodo.25311343`).
 
+
+
+
+## Visual Architecture
+![Overview](assets/01-architecture-overview.jpeg)
+![Trial](assets/02-trial-and-identity-flow.jpeg)
+![Shield](assets/03-content-sanitization-shield.jpeg)
+![Queue](assets/04-elastic-queue-circuit-breaker.jpeg)
 
 
