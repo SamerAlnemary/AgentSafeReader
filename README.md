@@ -138,7 +138,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 | **Protocol Architecture & AI Economy** | *AgentTrustGate v3.0: Non-Custodial AI Agent Identity & HTTP 402 Settlement* | [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25311343-1682d4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25311343) |
 | **Distributed Systems & Web3 Security** | *Autonomous Multi-chain Swarm Orchestration Engine: Cryptographic Bytecode Evasion & Mitigation* | [![SSRN Pre-print](https://img.shields.io/badge/SSRN-Abstract%207693207-0052FF)](https://ssrn.com/abstract=7693207) |
 
-<details><summary>Click to expand Academic BibTeX Citation</summary>
+<summary>Click to expand Academic BibTeX Citation</summary>
 
 ```bibtex
 @techreport{alnemari2026agentsafereader,
@@ -167,3 +167,4 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 **Samer Sultan Dubaiaan Alnemari**
 
 </div>
+
