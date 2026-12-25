@@ -32,7 +32,7 @@ Every response returns clean Markdown along with real-time security, compression
 - `X-Tokens-Saved: <percentage>%` — Token reduction vs. raw HTML
 - `X-Agent-Safety: Verified-Clean` — Multi-pass sanitization attestation
 - `X-Content-Sha256: 0x...` — Deterministic SHA-256 integrity hash of the clean Markdown output
-- `X-Trial-Remaining: <0..2>` — Remaining anonymous trial pages
+- `X-Trial-Remaining: <0..4>` — Remaining anonymous trial pages
 
 ---
 
@@ -143,4 +143,5 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 **Samer Sultan Dubaiaan Alnemari**
 
 </div>
+
 
