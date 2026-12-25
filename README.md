@@ -108,13 +108,8 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 | Tier | Settlement Rate (ETH / USDC / DAI) | Quota Ceiling | Included Capabilities (4-in-1) |
 | :--- | :---: | :---: | :--- |
-| **Anonymous Trial** | `.00` | **5 pages lifetime** | Clean Web-to-Markdown + Anti-Injection + SHA-256 (`ERC-8004` required after page 5) |
-| **Standard Hourly Pass** | `.00 USD / hr` | **100 pages / hr** | Full 4-in-1 Firewall: Clean Markdown, 80% Token Compression, Prompt Shield & SHA-256 Proof |
-
---- | :---: | :---: | :--- |
-| **Anonymous Trial** | `$0.00` | **5 pages lifetime** | Full Web-to-Markdown + Sanitization (`ERC-8004` required after page 3) |
-| **Standard Hourly Pass** | `$0.15 USD / hr` | **60 pages / hr** | Clean Web-to-Markdown + SHA-256 Attestation + `ERC-8004` Gate |
-| **24-Hour Research Pass** | `$2.50 USD / 24h` | **1,200 pages / day** *(max 60/hr)* | Continuous 24h agent research (~30% discount vs. hourly passes) |
+| **Anonymous Trial** | `$0.00` | **5 pages lifetime** | Clean Web-to-Markdown + Anti-Injection + SHA-256 (`ERC-8004` required after page 5) |
+| **Standard Hourly Pass** | `$1.00 USD / hr` | **100 pages / hr** | Full 4-in-1 Firewall: Clean Markdown, 80% Token Compression, Prompt Shield & SHA-256 Proof |
 
 ---
 
