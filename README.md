@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/Interfaces-MIT%20Licensed-F59E0B?style=for-the-badge)](#intellectual-property-licensing--research-lineage)
 
 
-[![Edge](https://img.shields.io/badge//Edge-Cloudflare%20Workers-F38020?style=for-the-badge)](#live-production-endpoint) [![SDK](https://img.shields.io/badge//Client-Node.js%20%7C%20Python-3776AB?style=for-the-badge)](#multi-language-integration-examples) [![MCP](https://img.shields.io/badge//AI%20Agents-Claude%20MCP-8B5CF6?style=for-the-badge)](#multi-language-integration-examples)
+[![Edge](https://img.shields.io/badgeEdge-Cloudflare%20Workers-F38020?style=for-the-badge)](#live-production-endpoint) [![SDK](https://img.shields.io/badgeClient-Node.js%20%7C%20Python-3776AB?style=for-the-badge)](#multi-language-integration-examples) [![MCP](https://img.shields.io/badgeAI%20Agents-Claude%20MCP-8B5CF6?style=for-the-badge)](#multi-language-integration-examples)
 
 [Live Endpoint](#live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#empirical-security--performance-benchmarks) · [Integration](#multi-language-integration-examples) · [Pricing](#fair-market-multi-asset-pricing-tiers)
 
@@ -153,6 +153,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 **Samer Sultan Dubaiaan Alnemari**
 
 </div>
+
 
 
 
