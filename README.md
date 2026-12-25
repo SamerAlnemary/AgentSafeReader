@@ -10,6 +10,9 @@
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1%20Spec-10B981?style=for-the-badge)](openapi/openapi.json)
 [![License](https://img.shields.io/badge/Interfaces-MIT%20Licensed-F59E0B?style=for-the-badge)](#intellectual-property-licensing--research-lineage)
 
+
+[![Edge](https://img.shields.io/badge//Edge-Cloudflare%20Workers-F38020?style=for-the-badge)](#live-production-endpoint) [![SDK](https://img.shields.io/badge//Client-Node.js%20%7C%20Python-3776AB?style=for-the-badge)](#multi-language-integration-examples) [![MCP](https://img.shields.io/badge//AI%20Agents-Claude%20MCP-8B5CF6?style=for-the-badge)](#multi-language-integration-examples)
+
 [Live Endpoint](#live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#empirical-security--performance-benchmarks) · [Integration](#multi-language-integration-examples) · [Pricing](#fair-market-multi-asset-pricing-tiers)
 
 </div>
@@ -128,26 +131,38 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 - **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless adoption across AI agent frameworks.
 - **Foundational Protocol Citation:** Built upon [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) — Samer Sultan Dubaiaan Alnemari (2026), *Zenodo*, `DOI: 10.5281/zenodo.25311343`.
 
-### Academic & Architectural Citation (BibTeX)
+## 🔬 Research & Theoretical Foundations
+
+| Domain | Publication Title | Archive & Identifier |
+| :--- | :--- | :--- |
+| **Protocol Architecture & AI Economy** | *AgentTrustGate v3.0: Non-Custodial AI Agent Identity & HTTP 402 Settlement* | [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25311343-1682d4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25311343) |
+| **Distributed Systems & Web3 Security** | *Autonomous Multi-chain Swarm Orchestration Engine: Cryptographic Bytecode Evasion & Mitigation* | [![SSRN Pre-print](https://img.shields.io/badge/SSRN-Abstract%207693207-0052FF)](https://ssrn.com/abstract=7693207) |
+
+<details><summary>Click to expand Academic BibTeX Citation</summary>
+
 ```bibtex
 @techreport{alnemari2026agentsafereader,
   author      = {Alnemari, Samer Sultan Dubaiaan},
-  title       = {AgentSafeReader: A Zero-Database Defensive Content Firewall, Anti-Injection Sanitizer, and Elastic x402 Settlement Gateway for Autonomous AI Agents},
-  institution = {Independent Systems Architecture Research},
+  title       = {AgentSafeReader: Defensive Web-to-Markdown Content Firewall & Elastic x402 Gateway},
   year        = {2026},
-  url         = {https://agent-safe-reader.agenttrustgate.workers.dev},
   note        = {Built upon AgentTrustGate v3.0 (DOI: 10.5281/zenodo.25311343)}
 }
 ```
+
+</details>
 
 ---
 
 <div align="center">
 
-### AgentSafeReader Edge Firewall
+### **AgentSafeReader Edge Firewall**
 
-*Architected & Solo-Engineered in Saudi Arabia 🇸🇦*  
+**Architected & Solo-Engineered in Saudi Arabia** <img src="assets/sa-flag.png" alt="Saudi Arabia" width="22" align="absmiddle" />  
 *Defensive Web-to-Markdown Infrastructure for the Global Agentic Economy*
+
+<br/>
+
+[![SSRN Author Portfolio](https://img.shields.io/badge/SSRN-Author_Portfolio-0B0F19?style=for-the-badge)](https://ssrn.com/author=9323852)
 
 **Samer Sultan Dubaiaan Alnemari**
 
