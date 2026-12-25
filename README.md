@@ -20,7 +20,7 @@
 
 ---
 
-## Live Production Endpoint
+## 🌐 Live Production Endpoint
 - **Live Web-to-Markdown Edge Gateway:** `https://agent-safe-reader.agenttrustgate.workers.dev`
 - **Registered Provider Wallet (Base Mainnet):** `0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A`
 - **Underlying Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) (`0x3db1C9EAC03636C3738864e9Ee5275FB8035b148`)
@@ -58,7 +58,7 @@ To accommodate legitimate multi-step research bursts without exposing infrastruc
 
 ---
 
-## Empirical Security & Performance Benchmarks
+## 🛡️ Empirical Security & Performance Benchmarks
 Prior to production deployment, **AgentSafeReader** passed six automated security, chaos, and concurrency certification suites:
 
 | Certification Gate | Verification Scope | Empirical Result | Status |
@@ -72,7 +72,7 @@ Prior to production deployment, **AgentSafeReader** passed six automated securit
 
 ---
 
-## Multi-Language Integration Examples
+## ⚡ Multi-Language Integration Examples
 
 ### Node.js / TypeScript
 ```javascript
@@ -104,7 +104,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 ---
 
-## Fair-Market Multi-Asset Pricing Tiers
+## 💳 Fair-Market Multi-Asset Pricing Tiers
 
 | Tier | Settlement Rate (ETH / USDC / DAI) | Quota Ceiling | Included Capabilities |
 | :--- | :---: | :---: | :--- |
@@ -115,7 +115,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 ---
 
-## API Endpoints & Discovery
+## 🔌 API Endpoints & Discovery
 - `GET /read?url={target_url}` — Convert a public webpage into clean Markdown (accepts optional `X-Agent-Wallet` header).
 - `GET /onboarding/tx-data` — Returns live on-chain hourly rates and ready-to-sign Base Mainnet calldata for ETH, USDC, and DAI.
 - `GET /.well-known/agent-trust-gate.json` — Machine-readable federated service discovery metadata.
@@ -123,7 +123,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 ---
 
-## Intellectual Property, Licensing & Research Lineage
+## 📚 Intellectual Property, Licensing & Research Lineage
 - **Hosted Web-to-Markdown Edge Service & Core Sanitizer:** Proprietary commercial service owned exclusively by **Samer Sultan Dubaiaan Alnemari**. All rights reserved.
 - **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless adoption across AI agent frameworks.
 - **Foundational Protocol Citation:** Built upon [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) — Samer Sultan Dubaiaan Alnemari (2026), *Zenodo*, `DOI: 10.5281/zenodo.25311343`.
@@ -139,3 +139,16 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
   note        = {Built upon AgentTrustGate v3.0 (DOI: 10.5281/zenodo.25311343)}
 }
 ```
+
+---
+
+<div align="center">
+
+### AgentSafeReader Edge Firewall
+
+*Architected & Solo-Engineered in Saudi Arabia 🇸🇦*  
+*Defensive Web-to-Markdown Infrastructure for the Global Agentic Economy*
+
+**Samer Sultan Dubaiaan Alnemari**
+
+</div>
