@@ -9,15 +9,11 @@
 [![Live Edge](https://img.shields.io/badge/Live_Edge-Healthy-10B981?style=flat-square)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
 [![License](https://img.shields.io/badge/Interfaces-MIT-F59E0B?style=flat-square)](LICENSE)
 
-[Live Endpoint](#-live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#security-benchmarks) · [Integration](#-multi-language-integration-examples) · [Pricing](#-fair-market-multi-asset-pricing-tiers)
+[Live Endpoint](#-live-production-endpoint) · [Architecture](#-service-architecture--visual-diagrams) · [Security Benchmarks](#security-benchmarks) · [Integration](#-multi-language-integration-examples) · [Pricing](#-fair-market-multi-asset-pricing-tiers)
 
 </div>
 
 **AgentSafeReader** converts complex, noisy webpages into clean, token-optimized **Markdown** in milliseconds for autonomous AI agents (MCP, LangChain, CrewAI, AutoGen). Built independently atop the **AgentTrustGate v3.0** protocol on Base Mainnet, it neutralizes indirect prompt injections, emits cryptographic SHA-256 integrity attestations, and shapes traffic bursts elastically.
-
-![System Architecture Overview](assets/01-architecture-overview.jpeg)
-
----
 
 ## 🌐 Live Production Endpoint
 - **Live Web-to-Markdown Edge Gateway:** `https://agent-safe-reader.agenttrustgate.workers.dev`
@@ -36,28 +32,30 @@ Every response returns clean Markdown along with real-time security, compression
 
 ---
 
-## 1. Pluggable 5-Page Trial & ERC-8004 Identity Lifecycle
-Agents can test up to **5 pages for free** without an API key or wallet. On the sixth request, the gateway emits a deterministic `HTTP 402` challenge guiding the agent to bind an **ERC-8004** on-chain identity and activate an hourly access pass settled atomically in **ETH, USDC, or DAI**.
+## 🏛️ Service Architecture & Visual Diagrams
 
+### 1. System Overview & Multi-Asset Settlement
+![System Architecture Overview](assets/01-architecture-overview.jpeg)
+
+> **Architectural Summary:** Incoming traffic from MCP servers, LangChain, and autonomous agents passes through a zero-database edge content firewall verified against Base Mainnet (`0x3db1C9EAC03636C3738864e9Ee5275FB8035b148`), delivering clean Markdown with SHA-256 integrity proofs and multi-asset settlement (**ETH, USDC, DAI**).
+
+### 2. Pluggable 5-Page Trial & ERC-8004 Identity Flow
 ![Trial and Identity Lifecycle](assets/02-trial-and-identity-flow.jpeg)
 
----
+> **Execution Flow:** New callers explore up to **5 pages for free** without an API key or wallet. Upon the sixth request, the gateway emits an `HTTP 402` challenge guiding the agent to bind an **ERC-8004** identity and activate a 100-page/hr pass.
 
-## 2. Multi-Pass Anti-Prompt Injection Shield
-Prior to Markdown compilation, every document passes through a stateful sanitization engine that neutralizes hidden CSS traps (`display:none`, `font-size:0`, transparent RGBA), hex/decimal entity obfuscation, HTML comments, and invisible zero-width Unicode characters—reducing LLM token overhead by up to 80%.
-
+### 3. Multi-Pass Anti-Prompt Injection Shield
 ![Content Sanitization Shield](assets/03-content-sanitization-shield.jpeg)
 
----
+> **Sanitization Mechanics:** Strips hidden CSS traps, encoded HTML entities, comments, and invisible Unicode characters prior to Markdown compilation—cutting LLM token overhead by up to 80%.
 
-## 3. Adaptive Traffic Shaping & Financial Circuit Breakers
-To accommodate legitimate multi-step research bursts without exposing infrastructure or agent treasuries to runaway loops, incoming traffic flows through an instant burst lane (calls 1–8), a smooth micro-pacing queue (calls 9–15), and strict on-chain hourly quota caps enforced globally via Edge KV.
-
+### 4. Adaptive Traffic Shaping & Financial Circuit Breakers
 ![Elastic Queue and Circuit Breaker](assets/04-elastic-queue-circuit-breaker.jpeg)
 
+> **Traffic & Quota Governance:** Absorbs burst traffic via an 8-slot fast lane and 7-slot micro-pacing queue while enforcing strict 100-page/hr on-chain circuit breakers via global Edge KV.
+
 ---
 
-<a name="security-benchmarks"></a>
 ## 🛡️ Empirical Security & Performance Benchmarks
 Prior to production deployment, **AgentSafeReader** passed six automated security, chaos, and concurrency certification suites:
 
