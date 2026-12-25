@@ -12,7 +12,7 @@
 [![Discovery](https://img.shields.io/badge/Discovery-.well--known-8B5CF6?style=for-the-badge)](well-known/agent-trust-gate.json)
 [![License](https://img.shields.io/badge/Interfaces-MIT%20Licensed-F59E0B?style=for-the-badge)](LICENSE)
 
-[Live Endpoint](#live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#empirical-security--performance-benchmarks) · [Integration](#multi-language-integration-examples) · [Pricing](#fair-market-multi-asset-pricing-tiers)
+[Live Endpoint](#-live-production-endpoint) · [Architecture](#1-pluggable-3-page-trial--erc-8004-identity-lifecycle) · [Security Benchmarks](#-empirical-security--performance-benchmarks) · [Integration](#-multi-language-integration-examples) · [Pricing](#-fair-market-multi-asset-pricing-tiers)
 
 </div>
 
@@ -152,6 +152,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 **Samer Sultan Dubaiaan Alnemari**
 
 </div>
+
 
 
 
