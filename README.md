@@ -24,7 +24,7 @@
 - **Registered Provider Wallet (Base Mainnet):** `0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A`
 - **Underlying Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) (`0x3db1C9EAC03636C3738864e9Ee5275FB8035b148`)
 
-### Instant Verification (Free 3-Page Anonymous Trial)
+### Instant Verification (Free 5-Page Anonymous Trial)
 ```bash
 curl -i "https://agent-safe-reader.agenttrustgate.workers.dev/read?url=https://example.org"
 ```
@@ -36,8 +36,8 @@ Every response returns clean Markdown along with real-time security, compression
 
 ---
 
-## 1. Pluggable 3-Page Trial & ERC-8004 Identity Lifecycle
-Agents can test up to **3 pages for free** without an API key or wallet. On the fourth request, the gateway emits a deterministic `HTTP 402` challenge guiding the agent to bind an **ERC-8004** on-chain identity and activate an hourly access pass settled atomically in **ETH, USDC, or DAI**.
+## 1. Pluggable 5-Page Trial & ERC-8004 Identity Lifecycle
+Agents can test up to **5 pages for free** without an API key or wallet. On the sixth request, the gateway emits a deterministic `HTTP 402` challenge guiding the agent to bind an **ERC-8004** on-chain identity and activate an hourly access pass settled atomically in **ETH, USDC, or DAI**.
 
 ![Trial and Identity Lifecycle](assets/02-trial-and-identity-flow.jpeg)
 
@@ -106,9 +106,13 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 ## 💳 Fair-Market Multi-Asset Pricing Tiers
 
-| Tier | Settlement Rate (ETH / USDC / DAI) | Quota Ceiling | Included Capabilities |
+| Tier | Settlement Rate (ETH / USDC / DAI) | Quota Ceiling | Included Capabilities (4-in-1) |
 | :--- | :---: | :---: | :--- |
-| **Anonymous Trial** | `$0.00` | **3 pages lifetime** | Full Web-to-Markdown + Sanitization (`ERC-8004` required after page 3) |
+| **Anonymous Trial** | `.00` | **5 pages lifetime** | Clean Web-to-Markdown + Anti-Injection + SHA-256 (`ERC-8004` required after page 5) |
+| **Standard Hourly Pass** | `.00 USD / hr` | **100 pages / hr** | Full 4-in-1 Firewall: Clean Markdown, 80% Token Compression, Prompt Shield & SHA-256 Proof |
+
+--- | :---: | :---: | :--- |
+| **Anonymous Trial** | `$0.00` | **5 pages lifetime** | Full Web-to-Markdown + Sanitization (`ERC-8004` required after page 3) |
 | **Standard Hourly Pass** | `$0.15 USD / hr` | **60 pages / hr** | Clean Web-to-Markdown + SHA-256 Attestation + `ERC-8004` Gate |
 | **24-Hour Research Pass** | `$2.50 USD / 24h` | **1,200 pages / day** *(max 60/hr)* | Continuous 24h agent research (~30% discount vs. hourly passes) |
 
@@ -144,3 +148,4 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 **Samer Sultan Dubaiaan Alnemari**
 
 </div>
+
