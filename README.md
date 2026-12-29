@@ -6,7 +6,7 @@
 [![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate_v3.0-0052FF?style=flat-square)](https://https://github.com)
 [![Contract](https://img.shields.io/badge/Base_Contract-0x3db1...b148-0052FF?style=flat-square)](https://basescan.org/address/0x3db1C9EAC03636C3738864e9Ee5275FB8035b148)
 [![Provider](https://img.shields.io/badge/Verified_Provider-0x30CF...935A-10B981?style=flat-square)](https://basescan.org/address/0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A)
-[![Live Edge](https://img.shields.io/badge/Live_Edge-Healthy-10B981?style=flat-square)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
+[![Live Edge](https://img.shields.io/website?url=https%3A%2F%2Fagent-safe-reader.agenttrustgate.workers.dev%2Fhealth&up_message=online&up_color=10B981&down_message=offline&down_color=EF4444&style=flat-square&label=Live%20Edge)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
 [![License](https://img.shields.io/badge/Interfaces-MIT-F59E0B?style=flat-square)](LICENSE)
 
 [Live Endpoint](#-live-production-endpoint) · [Architecture](#-service-architecture--visual-diagrams) · [Security Benchmarks](#security-benchmarks) · [Integration](#-multi-language-integration-examples) · [Pricing](#-fair-market-multi-asset-pricing-tiers)
