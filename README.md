@@ -98,7 +98,7 @@ def read_safe_webpage(target_url: str, agent_wallet: str = None) -> str:
 ```
 
 ### Claude Desktop / Cursor (MCP Ecosystem)
-Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://github.com/SamerAlnemary/AgentTrustGate) server so your AI agent can automatically bind its **ERC-8004** identity and settle hourly passes on Base Mainnet.
+Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://https://npmjs.com) server so your AI agent can automatically bind its **ERC-8004** identity and settle hourly passes on Base Mainnet.
 
 ---
 
@@ -136,7 +136,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 <br/>
 
-[![SSRN Author Portfolio](https://img.shields.io/badge/SSRN-Author_Portfolio-0B0F19?style=for-the-badge)](https://ssrn.com)
+[![SSRN Author Portfolio](https://img.shields.io/badge/SSRN-Author_Portfolio-0B0F19?style=for-the-badge)](https://ssrn.com/author=9323852)
 
 **Samer Sultan Dubaiaan Alnemari**
 
