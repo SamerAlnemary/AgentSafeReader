@@ -3,7 +3,7 @@
 # AgentSafeReader
 **Fast, Clean Web-to-Markdown API for AI Agents — with Built-in Anti-Prompt Injection Sanitization, SHA-256 Content Attestation & Multi-Asset x402 Settlement**
 
-[![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate_v3.0-0052FF?style=flat-square)](https://https://github.com)
+[![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate_v3.0-0052FF?style=flat-square)](https://github.com)
 [![Contract](https://img.shields.io/badge/Base_Contract-0x3db1...b148-0052FF?style=flat-square)](https://basescan.org/address/0x3db1C9EAC03636C3738864e9Ee5275FB8035b148)
 [![Provider](https://img.shields.io/badge/Verified_Provider-0x30CF...935A-10B981?style=flat-square)](https://basescan.org/address/0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A)
 [![Live Edge](https://img.shields.io/website?url=https%3A%2F%2Fagent-safe-reader.agenttrustgate.workers.dev%2Fhealth&up_message=online&up_color=10B981&down_message=offline&down_color=EF4444&style=flat-square&label=Live%20Edge)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
@@ -123,7 +123,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 - **Hosted Edge Service & Core Sanitizer:** Proprietary commercial service owned exclusively by **Samer Sultan Dubaiaan Alnemari**. All rights reserved.
 - **Public Integration Interfaces (`examples/`, `openapi/`, `well-known/`, `docs/`):** Licensed under the **MIT License** for frictionless adoption across AI agent frameworks.
-- **Underlying Trust & Settlement Protocol:** Built upon [AgentTrustGate v3.0](https://https://github.com) (`DOI: 10.5281/zenodo.25311343`).
+- **Underlying Trust & Settlement Protocol:** Built upon [AgentTrustGate v3.0](https://github.com) (`DOI: 10.5281/zenodo.25311343`).
 
 ---
 
@@ -136,7 +136,7 @@ Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://gith
 
 <br/>
 
-[![SSRN Author Portfolio](https://img.shields.io/badge/SSRN-Author_Portfolio-0B0F19?style=for-the-badge)](https://https://ssrn.com)
+[![SSRN Author Portfolio](https://img.shields.io/badge/SSRN-Author_Portfolio-0B0F19?style=for-the-badge)](https://ssrn.com)
 
 **Samer Sultan Dubaiaan Alnemari**
 
