@@ -98,7 +98,7 @@ def read_safe_webpage(target_url: str, agent_wallet: str = None) -> str:
 ```
 
 ### Claude Desktop / Cursor (MCP Ecosystem)
-Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://https://npmjs.com) server so your AI agent can automatically bind its **ERC-8004** identity and settle hourly passes on Base Mainnet.
+Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://www.npmjs.com/package/agent-trust-gate-mcp) server so your AI agent can automatically bind its **ERC-8004** identity and settle hourly passes on Base Mainnet.
 
 ---
 
