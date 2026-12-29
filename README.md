@@ -77,7 +77,7 @@ Prior to production deployment, **AgentSafeReader** passed six automated securit
 const ENDPOINT = "https://agent-safe-reader.agenttrustgate.workers.dev/read";
 
 async function readSafeWebpage(targetUrl, agentWallet = null) {
-  const headers = agentWallet ? { "X-Agent-Wallet": agentWallet } : {};
+  const headers = agentWallet ? { "X-Agent-Wallet": agentWallet, "X-Agent-Signature": walletSig, "X-Agent-Timestamp": ts, "X-Agent-Nonce": nonce } : {};
   const res = await fetch(ENDPOINT + "?url=" + encodeURIComponent(targetUrl), { headers });
 
   if (res.status === 402) return await res.json();
@@ -92,7 +92,7 @@ import urllib.parse, urllib.request
 
 def read_safe_webpage(target_url: str, agent_wallet: str = None) -> str:
     url = "https://agent-safe-reader.agenttrustgate.workers.dev/read?url=" + urllib.parse.quote(target_url, safe="")
-    req = urllib.request.Request(url, headers={"X-Agent-Wallet": agent_wallet} if agent_wallet else {})
+    req = urllib.request.Request(url, headers={"X-Agent-Wallet": agent_wallet, "X-Agent-Signature": wallet_sig, "X-Agent-Timestamp": ts, "X-Agent-Nonce": nonce} if agent_wallet else {})
     with urllib.request.urlopen(req, timeout=15) as resp:
         return resp.read().decode("utf-8")
 ```

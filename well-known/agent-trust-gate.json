@@ -1,4 +1,4 @@
-﻿{
+{
   "schemaVersion": "3.0",
   "serviceVersion": "2.1.0-federated",
   "name": "AgentSafeReader",
@@ -8,7 +8,11 @@
   "network": "Base Mainnet",
   "contractAddress": "0x3db1C9EAC03636C3738864e9Ee5275FB8035b148",
   "providerAddress": "0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A",
-  "acceptedAssets": ["ETH", "USDC", "DAI"],
+  "acceptedAssets": [
+    "ETH",
+    "USDC",
+    "DAI"
+  ],
   "requiredIdentityStandard": "ERC-8004",
   "attestationHeader": "X-Content-Sha256",
   "trialPolicy": {
@@ -19,6 +23,7 @@
     "extract": "/read",
     "onboarding": "/onboarding/tx-data",
     "health": "/health"
-  }
+  },
+  "trialPages": 5,
+  "authScheme": "EIP-191-Signed-Headers"
 }
-

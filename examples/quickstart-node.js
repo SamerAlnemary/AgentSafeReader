@@ -1,21 +1,15 @@
-﻿// Quickstart: Calling AgentSafeReader from Node.js / AI Agent
-const READER_ENDPOINT = "https://" + "agent-safe-reader.agenttrustgate.workers.dev/read";
+const BASE_URL = "https://agent-safe-reader.agenttrustgate.workers.dev";
 
-async function readSafeWebpage(targetUrl, agentWallet = null) {
-  const headers = {};
-  if (agentWallet) headers["X-Agent-Wallet"] = agentWallet;
-
-  const res = await fetch(`${READER_ENDPOINT}?url=${encodeURIComponent(targetUrl)}`, { headers });
-  console.log("Safety Attestation :", res.headers.get("X-Agent-Safety"));
-  console.log("Tokens Saved       :", res.headers.get("X-Tokens-Saved"));
-  console.log("Access Mode        :", res.headers.get("X-Access-Mode"));
-
-  if (res.status === 402) {
-    const challenge = await res.json();
-    console.log("402 Payment/Identity Challenge:", challenge);
-    return null;
-  }
-  return await res.text();
+export async function readCleanMarkdown(targetUrl, auth = null) {
+  const endpoint = `${BASE_URL}/read?url=${encodeURIComponent(targetUrl)}`;
+  const headers = auth
+    ? {
+        "X-Agent-Wallet": auth.wallet,
+        "X-Agent-Signature": auth.signature,
+        "X-Agent-Timestamp": String(auth.timestamp),
+        "X-Agent-Nonce": auth.nonce || ""
+      }
+    : {};
+  const response = await fetch(endpoint, { headers });
+  return { status: response.status, safety: response.headers.get("X-Agent-Safety"), body: await response.text() };
 }
-
-readSafeWebpage("https://example.org").then(console.log);

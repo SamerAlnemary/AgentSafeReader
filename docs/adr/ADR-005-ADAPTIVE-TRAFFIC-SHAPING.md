@@ -1,4 +1,4 @@
-﻿# ADR-005: Adaptive Traffic Shaping, Micro-Queuing & Singleflight Coalescing
+# ADR-005: Adaptive Traffic Shaping, Micro-Queuing & Singleflight Coalescing
 - **Status:** Implemented & Verified in R&D
 - **Date:** 2026-12-24
 - **Context:** Rigid rate-limiting rejects legitimate multi-step agent research bursts (e.g., CrewAI/LangChain parallel fetches), while unshaped bursts risk upstream IP blocks.

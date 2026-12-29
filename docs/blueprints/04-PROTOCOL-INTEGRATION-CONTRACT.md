@@ -1,4 +1,4 @@
-﻿# 04 - PROTOCOL INTEGRATION CONTRACT (AgentTrustGate v3.0)
+# 04 - PROTOCOL INTEGRATION CONTRACT (AgentTrustGate v3.0)
 Version: 1.0.0-Baseline | Network: Base Mainnet (Chain ID: 8453)
 
 ## 1. Verified Contract & Oracle Endpoints

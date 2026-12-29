@@ -1,4 +1,4 @@
-﻿# ADR-001: Stateful Nested-DOM & Unicode-Shield Sanitizer Upgrade
+# ADR-001: Stateful Nested-DOM & Unicode-Shield Sanitizer Upgrade
 - **Status:** Verified & Approved in R&D
 - **Date:** 2026-12-24
 - **Context:** Single-pass regex sanitizers can fail on deeply nested hidden HTML subtrees, hex/decimal CSS entity obfuscation, and zero-width/bidi Unicode prompt smuggling.

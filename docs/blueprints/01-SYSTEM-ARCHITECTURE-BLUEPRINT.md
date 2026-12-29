@@ -1,4 +1,4 @@
-﻿# 01 - SYSTEM ARCHITECTURE BLUEPRINT: AgentSafeReader
+# 01 - SYSTEM ARCHITECTURE BLUEPRINT: AgentSafeReader
 Version: 1.0.0-Baseline | Status: Approved Reference Foundation
 Pattern: Zero-Database Edge Content Firewall & Sanitizer on Base Mainnet
 
