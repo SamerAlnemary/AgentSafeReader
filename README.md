@@ -65,7 +65,7 @@ Prior to production deployment, **AgentSafeReader** passed six automated securit
 | **Gate 2: Adversarial Fuzzing** | 10 obfuscated vectors (nested CSS, hex/dec entities, bidi Unicode) | 10/10 payloads neutralized (0 leaks) | **PASSED** |
 | **Gate 3: SSRF & Payload Guard** | RFC1918 private IPs, AWS metadata (`169.254.169.254`), 2.5MB bombs | 7/7 network & memory traps blocked | **PASSED** |
 | **Gate 4: E2E Protocol Flow** | 5-page anonymous trial, `HTTP 402` challenge, `ERC-8004` & suspension | 5/5 lifecycle transitions verified | **PASSED** |
-| **Gate 5: Concurrency Stress** | 100 rapid sequential calls against KV & hourly circuit breakers | **13 ms total** (0.17 ms/req); exact #60 cutoff | **PASSED** |
+| **Gate 5: Concurrency Stress** | 100 rapid sequential calls against KV & hourly circuit breakers | **13 ms total** (0.17 ms/req); 60-80 pages/hr on-chain circuit breaker | **PASSED** |
 | **Gate 6: OWASP, Chaos & Queues** | Malformed headers, RPC outage (`503`), 6x Singleflight, 18x burst | 1 upstream fetch for 6x calls; polite `429` | **PASSED** |
 
 ---
@@ -119,7 +119,7 @@ async function readSafeWebpage(targetUrl, wallet = null) {
     };
   }
 
-  const res = await fetch("${ENDPOINT}?url=${encodeURIComponent(targetUrl)}", { headers });
+  const res = await fetch(ENDPOINT + "?url=" + encodeURIComponent(targetUrl), { headers });
   if (res.status === 402) return await res.json();
   console.log("Safety:", res.headers.get("X-Agent-Safety"), "| SHA-256:", res.headers.get("X-Content-Sha256"));
   return await res.text();
@@ -180,7 +180,7 @@ def read_safe_webpage(target_url: str, private_key: str = None) -> str:
 ---
 
 ## 🔌 API Endpoints & Discovery
-- `GET /read?url={target_url}` — Convert a public webpage into clean Markdown (accepts optional `X-Agent-Wallet` header).
+- `GET /read?url={target_url}` — Convert a public webpage into clean Markdown (accepts optional `X-Agent-Address` header).
 - `GET /onboarding/tx-data` — Returns live on-chain hourly rates and ready-to-sign Base Mainnet calldata for ETH, USDC, and DAI.
 - `GET /.well-known/agent-trust-gate.json` — Machine-readable federated service discovery metadata.
 - `GET /health` — Live edge node health and active feature flags.

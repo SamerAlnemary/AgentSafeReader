@@ -17,7 +17,7 @@
             "schema": { "type": "string", "format": "uri" }
           },
           {
-            "name": "X-Agent-Wallet",
+            "name": "X-Agent-Address",
             "in": "header",
             "required": false,
             "schema": { "type": "string" },

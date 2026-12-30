@@ -16,7 +16,7 @@
   "requiredIdentityStandard": "ERC-8004",
   "attestationHeader": "X-Content-Sha256",
   "trialPolicy": {
-    "anonymousLifetimePages": 3,
+    "anonymousLifetimePages": 5,
     "enforcementAfterTrial": "HTTP_402_ERC8004_REQUIRED"
   },
   "endpoints": {
