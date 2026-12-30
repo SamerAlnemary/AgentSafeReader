@@ -72,13 +72,13 @@ Prior to production deployment, **AgentSafeReader** passed six automated securit
 
 ## Cryptographic Wallet Authentication (EIP-191)
 
-Anonymous callers receive **5 free trial pages** without any wallet headers. To authenticate an **ERC-8004** agent wallet and use a paid hourly pass, include four headers (`X-Agent-Wallet`, `X-Agent-Signature`, `X-Agent-Timestamp`, and a unique single-use `X-Agent-Nonce`) signing the exact newline-delimited EIP-191 message bound to Base Mainnet (`8453`) and the provider address:
+Anonymous callers receive **5 free trial pages** without any wallet headers. To authenticate an **ERC-8004** agent wallet and use a paid hourly pass, include four headers (`X-Agent-Address`, `X-Agent-Signature`, `X-Agent-Timestamp`, and a unique single-use `X-Agent-Nonce`) signing the standard **AgentTrustGate Auth** EIP-191 message (`AgentTrustGateSDK.buildAuthMessage` compatible):
 
 ```text
-AgentSafeReader Auth
+AgentTrustGate Auth
 ChainId: 8453
 Provider: 0x30cf47b2eeb47721d5ccd11e75cfd86e9be3935a
-Wallet: <lowercase_agent_wallet>
+Agent: <lowercase_agent_wallet>
 Timestamp: <unix_timestamp_ms>
 Nonce: <unique_random_nonce>
 Method: GET
@@ -87,10 +87,11 @@ Path: /read
 
 ## Multi-Language Integration Examples
 
-### Node.js / TypeScript (`ethers` v6)
+### Node.js / TypeScript (`ethers` v6 & `agent-trust-gate-sdk`)
 ```javascript
 import crypto from "node:crypto";
 import { ethers } from "ethers";
+import { AgentTrustGateSDK } from "agent-trust-gate-sdk";
 
 const ENDPOINT = "https://agent-safe-reader.agenttrustgate.workers.dev/read";
 const PROVIDER = "0x30cf47b2eeb47721d5ccd11e75cfd86e9be3935a";
@@ -100,33 +101,32 @@ async function readSafeWebpage(targetUrl, wallet = null) {
   if (wallet) {
     const timestamp = Date.now().toString();
     const nonce = crypto.randomUUID();
-    const message = [
-      "AgentSafeReader Auth",
-      "ChainId: 8453",
-      `Provider: ${PROVIDER}`,
-      `Wallet: ${wallet.address.toLowerCase()}`,
-      `Timestamp: ${timestamp}`,
-      `Nonce: ${nonce}`,
-      "Method: GET",
-      "Path: /read"
-    ].join("\n");
+    const message = AgentTrustGateSDK.buildAuthMessage({
+      agentAddress: wallet.address,
+      providerAddress: PROVIDER,
+      chainId: 8453,
+      timestamp,
+      nonce,
+      method: "GET",
+      path: "/read"
+    });
     const signature = await wallet.signMessage(message);
     headers = {
-      "X-Agent-Wallet": wallet.address,
+      "X-Agent-Address": wallet.address,
       "X-Agent-Signature": signature,
       "X-Agent-Timestamp": timestamp,
       "X-Agent-Nonce": nonce
     };
   }
 
-  const res = await fetch(`?url=${encodeURIComponent(targetUrl)}`, { headers });
+  const res = await fetch("${ENDPOINT}?url=${encodeURIComponent(targetUrl)}", { headers });
   if (res.status === 402) return await res.json();
   console.log("Safety:", res.headers.get("X-Agent-Safety"), "| SHA-256:", res.headers.get("X-Content-Sha256"));
   return await res.text();
 }
 ```
 
-### Python (`eth-account`)
+### Python (`eth-account` & `agent-trust-gate`)
 ```python
 import time
 import uuid
@@ -134,6 +134,7 @@ import urllib.parse
 import urllib.request
 from eth_account import Account
 from eth_account.messages import encode_defunct
+from agent_trust_gate import AgentTrustGateClient
 
 ENDPOINT = "https://agent-safe-reader.agenttrustgate.workers.dev/read"
 PROVIDER = "0x30cf47b2eeb47721d5ccd11e75cfd86e9be3935a"
@@ -144,20 +145,20 @@ def read_safe_webpage(target_url: str, private_key: str = None) -> str:
         acct = Account.from_key(private_key)
         timestamp = str(int(time.time() * 1000))
         nonce = str(uuid.uuid4())
-        message = "\n".join([
-            "AgentSafeReader Auth",
-            "ChainId: 8453",
-            f"Provider: {PROVIDER}",
-            f"Wallet: {acct.address.lower()}",
-            f"Timestamp: {timestamp}",
-            f"Nonce: {nonce}",
-            "Method: GET",
-            "Path: /read",
-        ])
+        message = AgentTrustGateClient.build_auth_message(
+            agent_address=acct.address,
+            provider_address=PROVIDER,
+            chain_id=8453,
+            timestamp=timestamp,
+            nonce=nonce,
+            method="GET",
+            path="/read",
+        )
         signed = acct.sign_message(encode_defunct(text=message))
+        sig_hex = "0x" + signed.signature.hex().removeprefix("0x")
         headers = {
-            "X-Agent-Wallet": acct.address,
-            "X-Agent-Signature": signed.signature.hex(),
+            "X-Agent-Address": acct.address,
+            "X-Agent-Signature": sig_hex,
             "X-Agent-Timestamp": timestamp,
             "X-Agent-Nonce": nonce,
         }
