@@ -65,7 +65,7 @@ Prior to production deployment, **AgentSafeReader** passed six automated securit
 | **Gate 2: Adversarial Fuzzing** | 10 obfuscated vectors (nested CSS, hex/dec entities, bidi Unicode) | 10/10 payloads neutralized (0 leaks) | **PASSED** |
 | **Gate 3: SSRF & Payload Guard** | RFC1918 private IPs, AWS metadata (`169.254.169.254`), 2.5MB bombs | 7/7 network & memory traps blocked | **PASSED** |
 | **Gate 4: E2E Protocol Flow** | 5-page anonymous trial, `HTTP 402` challenge, `ERC-8004` & suspension | 5/5 lifecycle transitions verified | **PASSED** |
-| **Gate 5: Concurrency Stress** | 100 rapid sequential calls against KV & hourly circuit breakers | **13 ms total** (0.17 ms/req); 60-80 pages/hr on-chain circuit breaker | **PASSED** |
+| **Gate 5: Concurrency Stress** | 100 rapid sequential calls against KV & hourly circuit breakers | **13 ms total** (0.17 ms/req); 100 pages/hr on-chain circuit breaker | **PASSED** |
 | **Gate 6: OWASP, Chaos & Queues** | Malformed headers, RPC outage (`503`), 6x Singleflight, 18x burst | 1 upstream fetch for 6x calls; polite `429` | **PASSED** |
 
 ---

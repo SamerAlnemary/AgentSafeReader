@@ -32,7 +32,7 @@ def build_signed_headers(private_key: str, method: str = "GET", path: str = "/re
     }
 
 def read_clean_markdown(target_url: str, private_key: str | None = None) -> tuple[int, str]:
-    endpoint = f"{BASE_URL}?url={urllib.parse.quote(target_url, safe=\x27\x27)}"
+    endpoint = f"{BASE_URL}?url={urllib.parse.quote(target_url, safe="")}"
     headers = build_signed_headers(private_key, "GET", "/read") if private_key else {}
     req = urllib.request.Request(endpoint, headers=headers)
     with urllib.request.urlopen(req, timeout=20) as resp:
