@@ -26,7 +26,7 @@ curl -i "https://agent-safe-reader.agenttrustgate.workers.dev/read?url=https://e
 ```
 Every response returns clean Markdown along with real-time security, compression, and cryptographic attestation headers:
 - `X-Tokens-Saved: <percentage>%` — Token reduction vs. raw HTML
-- `X-Agent-Safety: Sanitized-Threats-Neutralized` — Multi-pass sanitization attestation
+- `X-Agent-Safety: Hidden-Content-Removed` — Multi-pass sanitization attestation
 - `X-Content-Sha256: 0x...` — Deterministic SHA-256 integrity hash of the clean Markdown output
 - `X-Trial-Remaining: <0..4>` — Remaining anonymous trial pages
 

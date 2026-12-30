@@ -7,7 +7,7 @@ Pattern: Zero-Database Edge Content Firewall & Sanitizer on Base Mainnet
 - Service Layer (AgentSafeReader): Runs independently on Cloudflare Workers Edge. Performs zero-gas eth_call verification, enforces rate/quota circuit breakers, neutralizes indirect prompt injections, and outputs token-optimized Markdown.
 
 ## 2. Five-Stage Request Execution Pipeline
-1. Identity & Trial Gate: Allows up to 3 lifetime trial pages per anonymous fingerprint before enforcing mandatory ERC-8004 identity registration.
+1. Identity & Trial Gate: Allows up to 5 lifetime trial pages per anonymous fingerprint before enforcing mandatory ERC-8004 identity registration.
 2. Quota & Circuit-Breaker Guard: Enforces strict hourly request caps (60-80 req/hr) to prevent runaway agent loops (Denial-of-Wallet protection).
 3. Zero-Cost Edge Cache: Serves repeated URL requests within 30 minutes directly from Edge Cache in under 2ms.
 4. Security Sanitizer: Strips hidden CSS traps, zero-font directives, HTML comments, and embedded scripts (Indirect Prompt Injection mitigation).
