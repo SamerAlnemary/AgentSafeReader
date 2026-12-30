@@ -26,7 +26,7 @@ curl -i "https://agent-safe-reader.agenttrustgate.workers.dev/read?url=https://e
 ```
 Every response returns clean Markdown along with real-time security, compression, and cryptographic attestation headers:
 - `X-Tokens-Saved: <percentage>%` — Token reduction vs. raw HTML
-- `X-Agent-Safety: Verified-Clean` — Multi-pass sanitization attestation
+- `X-Agent-Safety: Sanitized-Threats-Neutralized` — Multi-pass sanitization attestation
 - `X-Content-Sha256: 0x...` — Deterministic SHA-256 integrity hash of the clean Markdown output
 - `X-Trial-Remaining: <0..4>` — Remaining anonymous trial pages
 
@@ -70,36 +70,103 @@ Prior to production deployment, **AgentSafeReader** passed six automated securit
 
 ---
 
-## ⚡ Multi-Language Integration Examples
+## Cryptographic Wallet Authentication (EIP-191)
 
-### Node.js / TypeScript
+Anonymous callers receive **5 free trial pages** without any wallet headers. To authenticate an **ERC-8004** agent wallet and use a paid hourly pass, include four headers (`X-Agent-Wallet`, `X-Agent-Signature`, `X-Agent-Timestamp`, and a unique single-use `X-Agent-Nonce`) signing the exact newline-delimited EIP-191 message bound to Base Mainnet (`8453`) and the provider address:
+
+```text
+AgentSafeReader Auth
+ChainId: 8453
+Provider: 0x30cf47b2eeb47721d5ccd11e75cfd86e9be3935a
+Wallet: <lowercase_agent_wallet>
+Timestamp: <unix_timestamp_ms>
+Nonce: <unique_random_nonce>
+Method: GET
+Path: /read
+```
+
+## Multi-Language Integration Examples
+
+### Node.js / TypeScript (`ethers` v6)
 ```javascript
+import crypto from "node:crypto";
+import { ethers } from "ethers";
+
 const ENDPOINT = "https://agent-safe-reader.agenttrustgate.workers.dev/read";
+const PROVIDER = "0x30cf47b2eeb47721d5ccd11e75cfd86e9be3935a";
 
-async function readSafeWebpage(targetUrl, agentWallet = null) {
-  const headers = agentWallet ? { "X-Agent-Wallet": agentWallet, "X-Agent-Signature": walletSig, "X-Agent-Timestamp": ts, "X-Agent-Nonce": nonce } : {};
-  const res = await fetch(ENDPOINT + "?url=" + encodeURIComponent(targetUrl), { headers });
+async function readSafeWebpage(targetUrl, wallet = null) {
+  let headers = {};
+  if (wallet) {
+    const timestamp = Date.now().toString();
+    const nonce = crypto.randomUUID();
+    const message = [
+      "AgentSafeReader Auth",
+      "ChainId: 8453",
+      `Provider: ${PROVIDER}`,
+      `Wallet: ${wallet.address.toLowerCase()}`,
+      `Timestamp: ${timestamp}`,
+      `Nonce: ${nonce}`,
+      "Method: GET",
+      "Path: /read"
+    ].join("\n");
+    const signature = await wallet.signMessage(message);
+    headers = {
+      "X-Agent-Wallet": wallet.address,
+      "X-Agent-Signature": signature,
+      "X-Agent-Timestamp": timestamp,
+      "X-Agent-Nonce": nonce
+    };
+  }
 
+  const res = await fetch(`?url=${encodeURIComponent(targetUrl)}`, { headers });
   if (res.status === 402) return await res.json();
   console.log("Safety:", res.headers.get("X-Agent-Safety"), "| SHA-256:", res.headers.get("X-Content-Sha256"));
   return await res.text();
 }
 ```
 
-### Python
+### Python (`eth-account`)
 ```python
-import urllib.parse, urllib.request
+import time
+import uuid
+import urllib.parse
+import urllib.request
+from eth_account import Account
+from eth_account.messages import encode_defunct
 
-def read_safe_webpage(target_url: str, agent_wallet: str = None) -> str:
-    url = "https://agent-safe-reader.agenttrustgate.workers.dev/read?url=" + urllib.parse.quote(target_url, safe="")
-    req = urllib.request.Request(url, headers={"X-Agent-Wallet": agent_wallet, "X-Agent-Signature": wallet_sig, "X-Agent-Timestamp": ts, "X-Agent-Nonce": nonce} if agent_wallet else {})
+ENDPOINT = "https://agent-safe-reader.agenttrustgate.workers.dev/read"
+PROVIDER = "0x30cf47b2eeb47721d5ccd11e75cfd86e9be3935a"
+
+def read_safe_webpage(target_url: str, private_key: str = None) -> str:
+    headers = {}
+    if private_key:
+        acct = Account.from_key(private_key)
+        timestamp = str(int(time.time() * 1000))
+        nonce = str(uuid.uuid4())
+        message = "\n".join([
+            "AgentSafeReader Auth",
+            "ChainId: 8453",
+            f"Provider: {PROVIDER}",
+            f"Wallet: {acct.address.lower()}",
+            f"Timestamp: {timestamp}",
+            f"Nonce: {nonce}",
+            "Method: GET",
+            "Path: /read",
+        ])
+        signed = acct.sign_message(encode_defunct(text=message))
+        headers = {
+            "X-Agent-Wallet": acct.address,
+            "X-Agent-Signature": signed.signature.hex(),
+            "X-Agent-Timestamp": timestamp,
+            "X-Agent-Nonce": nonce,
+        }
+
+    url = f"{ENDPOINT}?url={urllib.parse.quote(target_url, safe='')}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=15) as resp:
         return resp.read().decode("utf-8")
 ```
-
-### Claude Desktop / Cursor (MCP Ecosystem)
-Pair **AgentSafeReader** with the official [`agent-trust-gate-mcp`](https://www.npmjs.com/package/agent-trust-gate-mcp) server so your AI agent can automatically bind its **ERC-8004** identity and settle hourly passes on Base Mainnet.
-
 ---
 
 ## 💳 Fair-Market Multi-Asset Pricing Tiers
