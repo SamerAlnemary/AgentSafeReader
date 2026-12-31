@@ -4,7 +4,7 @@
 **Fast, Clean Web-to-Markdown API for AI Agents — with Built-in Anti-Prompt Injection Sanitization, SHA-256 Content Attestation & Multi-Asset x402 Settlement**
 
 [![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate_v3.0-0052FF?style=flat-square)](https://github.com/SamerAlnemary/AgentTrustGate)
-[![Contract](https://img.shields.io/badge/Base_Contract-0x3db1...b148-0052FF?style=flat-square)](https://basescan.org/address/0x3db1C9EAC03636C3738864e9Ee5275FB8035b148)
+[![Contract](https://img.shields.io/badge/Base_Contract-0x3db1...b148-0052FF?style=flat-square)](https://basescan.org/address/0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC)
 [![Provider](https://img.shields.io/badge/Verified_Provider-0x30CF...935A-10B981?style=flat-square)](https://basescan.org/address/0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A)
 [![Live Edge](https://img.shields.io/website?url=https%3A%2F%2Fagent-safe-reader.agenttrustgate.workers.dev%2Fhealth&up_message=online&up_color=10B981&down_message=offline&down_color=EF4444&style=flat-square&label=Live%20Edge)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
 [![License](https://img.shields.io/badge/Interfaces-MIT-F59E0B?style=flat-square)](LICENSE)
@@ -18,7 +18,7 @@
 ## 🌐 Live Production Endpoint
 - **Live Web-to-Markdown Edge Gateway:** `https://agent-safe-reader.agenttrustgate.workers.dev`
 - **Registered Provider Wallet (Base Mainnet):** `0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A`
-- **Underlying Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) (`0x3db1C9EAC03636C3738864e9Ee5275FB8035b148`)
+- **Underlying Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) (`0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC`)
 
 ### Instant Verification (Free 5-Page Anonymous Trial)
 ```bash
@@ -37,7 +37,7 @@ Every response returns clean Markdown along with real-time security, compression
 ### 1. System Overview & Multi-Asset Settlement
 ![System Architecture Overview](assets/01-architecture-overview.jpeg)
 
-> **Architectural Summary:** Incoming traffic from MCP servers, LangChain, and autonomous agents passes through a zero-database edge content firewall verified against Base Mainnet (`0x3db1C9EAC03636C3738864e9Ee5275FB8035b148`), delivering clean Markdown with SHA-256 integrity proofs and multi-asset settlement (**ETH, USDC, DAI**).
+> **Architectural Summary:** Incoming traffic from MCP servers, LangChain, and autonomous agents passes through a zero-database edge content firewall verified against Base Mainnet (`0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC`), delivering clean Markdown with SHA-256 integrity proofs and multi-asset settlement (**ETH, USDC, DAI**).
 
 ### 2. Pluggable 5-Page Trial & ERC-8004 Identity Flow
 ![Trial and Identity Lifecycle](assets/02-trial-and-identity-flow.jpeg)
@@ -218,6 +218,6 @@ def read_safe_webpage(target_url: str, private_key: str = None) -> str:
 
 - **Test Agent Wallet:** `0x409a196Ca2B1b4db77973A58A5aA4626E1b99bD6`
 - **ERC-8004 Identity Mint (ID #1244484):** [View on BaseScan](https://basescan.org/tx/0x25005fa463e59a94487119a08380d231434c82d616a70b6a8ebb98cf14820090)
-- **USDC Approval (.00):** [View on BaseScan](https://basescan.org/tx/0x89e2cf76f05d54434e8f5a73f588b054525ecb3fc45742801e84cc3f8b25fc998)
-- **Hourly Access Pass Settlement (.00 USDC):** [View on BaseScan](https://basescan.org/tx/0x8ab4ef9a525793a97c5c85c797da88be783b2930d793ce569337bb491d9efef1)
+- **USDC Approval (.00):** [View on BaseScan](https://basescan.org/tx/0xf75ef7f4bb371a3a9fe7108bac8d73c6c0c57045e647e46d78bc19b42ad0aff5)
+- **Hourly Access Pass Settlement ($1.00 USDC):** [View on BaseScan](https://basescan.org/tx/0xe282630fdd7a0bb6cce9f1e63332fdb3e584b5d1d5124a8f6404502dc099fc1f)
 - **Authenticated `GET /read` Result:** `HTTP 200 OK` | `X-Agent-Safety: Hidden-Layer-Sanitized`
