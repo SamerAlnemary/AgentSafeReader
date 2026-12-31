@@ -4,7 +4,7 @@
 **Fast, Clean Web-to-Markdown API for AI Agents — with Built-in Anti-Prompt Injection Sanitization, SHA-256 Content Attestation & Multi-Asset x402 Settlement**
 
 [![Protocol](https://img.shields.io/badge/Protocol-AgentTrustGate_v3.0-0052FF?style=flat-square)](https://github.com/SamerAlnemary/AgentTrustGate)
-[![Contract](https://img.shields.io/badge/Base_Contract-0x3db1...b148-0052FF?style=flat-square)](https://basescan.org/address/0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC)
+[![Contract](https://img.shields.io/badge/Base_Contract-0x3db1...b148-0052FF?style=flat-square)](https://basescan.org/address/0xbaaA4a185985A06B6F7750e4036EE0bf457E4a1B)
 [![Provider](https://img.shields.io/badge/Verified_Provider-0x30CF...935A-10B981?style=flat-square)](https://basescan.org/address/0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A)
 [![Live Edge](https://img.shields.io/website?url=https%3A%2F%2Fagent-safe-reader.agenttrustgate.workers.dev%2Fhealth&up_message=online&up_color=10B981&down_message=offline&down_color=EF4444&style=flat-square&label=Live%20Edge)](https://agent-safe-reader.agenttrustgate.workers.dev/health)
 [![License](https://img.shields.io/badge/Interfaces-MIT-F59E0B?style=flat-square)](LICENSE)
@@ -18,7 +18,7 @@
 ## 🌐 Live Production Endpoint
 - **Live Web-to-Markdown Edge Gateway:** `https://agent-safe-reader.agenttrustgate.workers.dev`
 - **Registered Provider Wallet (Base Mainnet):** `0x30CF47b2EEb47721D5cCD11e75cFd86E9BE3935A`
-- **Underlying Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) (`0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC`)
+- **Underlying Settlement & Identity Protocol:** [AgentTrustGate v3.0](https://github.com/SamerAlnemary/AgentTrustGate) (`0xbaaA4a185985A06B6F7750e4036EE0bf457E4a1B`)
 
 ### Instant Verification (Free 5-Page Anonymous Trial)
 ```bash
@@ -37,7 +37,7 @@ Every response returns clean Markdown along with real-time security, compression
 ### 1. System Overview & Multi-Asset Settlement
 ![System Architecture Overview](assets/01-architecture-overview.jpeg)
 
-> **Architectural Summary:** Incoming traffic from MCP servers, LangChain, and autonomous agents passes through a zero-database edge content firewall verified against Base Mainnet (`0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC`), delivering clean Markdown with SHA-256 integrity proofs and multi-asset settlement (**ETH, USDC, DAI**).
+> **Architectural Summary:** Incoming traffic from MCP servers, LangChain, and autonomous agents passes through a zero-database edge content firewall verified against Base Mainnet (`0xbaaA4a185985A06B6F7750e4036EE0bf457E4a1B`), delivering clean Markdown with SHA-256 integrity proofs and multi-asset settlement (**ETH, USDC, DAI**).
 
 ### 2. Pluggable 5-Page Trial & ERC-8004 Identity Flow
 ![Trial and Identity Lifecycle](assets/02-trial-and-identity-flow.jpeg)
@@ -52,7 +52,7 @@ Every response returns clean Markdown along with real-time security, compression
 ### 4. Adaptive Traffic Shaping & Financial Circuit Breakers
 ![Elastic Queue and Circuit Breaker](assets/04-elastic-queue-circuit-breaker.jpeg)
 
-> **Traffic & Quota Governance:** Absorbs burst traffic via an 8-slot fast lane and 7-slot micro-pacing queue while enforcing strict 100-page/hr on-chain circuit breakers via global Edge KV.
+> **Traffic & Quota Governance:** Absorbs burst traffic via an 8-slot fast lane and 7-slot micro-pacing queue while enforcing strict 100-page/hr edge-enforced circuit breakers via global Cloudflare KV (backed by on-chain pass verification).
 
 ---
 
@@ -65,7 +65,7 @@ Prior to production deployment, **AgentSafeReader** passed six automated securit
 | **Gate 2: Adversarial Fuzzing** | 10 obfuscated vectors (nested CSS, hex/dec entities, bidi Unicode) | 10/10 payloads neutralized (0 leaks) | **PASSED** |
 | **Gate 3: SSRF & Payload Guard** | RFC1918 private IPs, AWS metadata (`169.254.169.254`), 2.5MB bombs | 7/7 network & memory traps blocked | **PASSED** |
 | **Gate 4: E2E Protocol Flow** | 5-page anonymous trial, `HTTP 402` challenge, `ERC-8004` & suspension | 5/5 lifecycle transitions verified | **PASSED** |
-| **Gate 5: Concurrency Stress** | 100 rapid sequential calls against KV & hourly circuit breakers | **13 ms total** (0.17 ms/req); 100 pages/hr on-chain circuit breaker | **PASSED** |
+| **Gate 5: Concurrency Stress** | 115 rapid sequential calls against KV & hourly circuit breakers | **20 ms total** (0.17 ms/req); 100 pages/hr edge KV cutoff (100 allowed, 15 halted) | **PASSED** |
 | **Gate 6: OWASP, Chaos & Queues** | Malformed headers, RPC outage (`503`), 6x Singleflight, 18x burst | 1 upstream fetch for 6x calls; polite `429` | **PASSED** |
 
 ---
@@ -87,11 +87,11 @@ Path: /read
 
 ## Multi-Language Integration Examples
 
-### Node.js / TypeScript (`ethers` v6 & `agent-trust-gate-sdk`)
+### Node.js / TypeScript (`ethers` v6 & `agenttrustgate`)
 ```javascript
 import crypto from "node:crypto";
 import { ethers } from "ethers";
-import { AgentTrustGateSDK } from "agent-trust-gate-sdk";
+import { AgentTrustGateSDK } from "agenttrustgate";
 
 const ENDPOINT = "https://agent-safe-reader.agenttrustgate.workers.dev/read";
 const PROVIDER = "0x30cf47b2eeb47721d5ccd11e75cfd86e9be3935a";

@@ -2,7 +2,7 @@
 Version: 1.0.0-Baseline | Network: Base Mainnet (Chain ID: 8453)
 
 ## 1. Verified Contract & Oracle Endpoints
-- Core Contract: 0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC
+- Core Contract: 0xbaaA4a185985A06B6F7750e4036EE0bf457E4a1B
 - Chainlink ETH/USD Feed: 0x71041dddad3595F9CEd3DcCFBe3D1F4b0a16Bb70
 - USDC Token (6 dec): 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
 - DAI Token (18 dec): 0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb

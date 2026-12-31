@@ -3,7 +3,7 @@ Version: 1.0.0-Baseline | Status: Approved Reference Foundation
 Pattern: Zero-Database Edge Content Firewall & Sanitizer on Base Mainnet
 
 ## 1. Architectural Separation (Strict Decoupling)
-- Protocol Layer (AgentTrustGate v3.0): Deployed on Base Mainnet (0x9Aa9E459d6725F3319dB2cf801F238574fB61cdC). Governs ERC-8004 identity binding, KYA reputation scoring (0-100), and non-custodial HTTP 402 settlement (70% Provider / 30% Treasury).
+- Protocol Layer (AgentTrustGate v3.0): Deployed on Base Mainnet (0xbaaA4a185985A06B6F7750e4036EE0bf457E4a1B). Governs ERC-8004 identity binding, KYA reputation scoring (0-100), and non-custodial HTTP 402 settlement (70% Provider / 30% Treasury).
 - Service Layer (AgentSafeReader): Runs independently on Cloudflare Workers Edge. Performs zero-gas eth_call verification, enforces rate/quota circuit breakers, neutralizes indirect prompt injections, and outputs token-optimized Markdown.
 
 ## 2. Five-Stage Request Execution Pipeline
